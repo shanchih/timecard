@@ -1,0 +1,30 @@
+{
+  "processInline": "N",
+  "processMode": "TIME_SUBMIT",
+  "timeRecordEvent": [
+    {
+      "startTime": "2025-09-29T00:00:00.000-08:00",
+      "stopTime": "",
+      "measure": "8",
+      "reporterIdType": "PERSON",
+      "reporterId": "4855508",
+      "comment": "ALEX-TEST-003",
+      "operationType": "ADD",
+      "referenceDate": "2025-09-29",
+      "timeRecordEventAttribute": [
+        {
+          "attributeName": "PayrollTimeType",
+          "attributeValue": "TL Reg Earning"
+        },
+        {
+          "attributeName": "PJC_PROJECT_ID",
+          "attributeValue": "300000100248207"
+        },
+        {
+          "attributeName": "PJC_TASK_ID",
+          "attributeValue": "100000207620373"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "processInline": "N",
+  "processMode": "TIME_SUBMIT",
+  "timeRecordEvent": [
+    {
+      "timeRecordId": "",
+      "timeRecordVersion": "",
+      "startTime": "2025-09-29T00:00:00.000-08:00",
+      "stopTime": "",
+      "measure": "8.5",
+      "reporterId": "4855508",
+      "reporterIdType": "PERSON",
+      "crudStatusValue": "0",
+      "comment": "ALEX-Test-Load 002",
+      "timeRecordEventAttribute": [
+        {
+          "attributeName": "PayrollTimeType",
+          "attributeValue": "TL Reg Earning"
+        },
+        {
+          "attributeName": "PJC_PROJECT_ID",
+          "attributeValue": "300000100248207"
+        },
+        {
+          "attributeName": "PJC_TASK_ID",
+          "attributeValue": "100000207620373"
+        },
+        {
+          "attributeName": "PJC_SYSTEM_LINKAGE_FUNCTION",
+          "attributeValue": "ST"
+        },
+        {
+          "attributeName": "PJC_EXPENDITURE_TYPE_ID",
+          "attributeValue": "300000100863737"
+        },
+        {
+          "attributeName": "PJC_EXPENDITURE_TYPE_NAME",
+          "attributeValue": "300000100863737 - ST"
+        }
+      ]
+    }
+  ]
+}
